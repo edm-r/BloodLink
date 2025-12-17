@@ -1,0 +1,20 @@
+{
+  "node": {
+    "00b8a5758aeb8c07245a33b749e14982bd479385da": {
+      "workers": {
+        "app/admin/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/dashboard/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "app/admin/dashboard/page.tsx"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/page": "rsc"
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "app/admin/dashboard/page.tsx"
+    }
+  },
+  "edge": {}
+}

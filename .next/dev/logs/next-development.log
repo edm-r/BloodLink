@@ -1,0 +1,7 @@
+[00:00:01.008] Server  LOG      ✓ Ready in 762ms
+[00:00:11.675] Server  ERROR   TypeError: fetch failed
+[00:00:22.411] Server  ERROR   TypeError: fetch failed
+[00:00:33.366] Server  ERROR   TypeError: fetch failed
+[00:00:33.385] Server  ERROR   AuthRetryableFetchError: fetch failed
+[00:00:33.409] Server  ERROR   AuthRetryableFetchError: fetch failed
+[00:00:36.418] Server  LOG      ○ Compiling /auth/login ...

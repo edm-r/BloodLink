@@ -1,0 +1,20 @@
+{
+  "node": {
+    "00ae20e50362b2432988c80ac17dcdd929f4a72c52": {
+      "workers": {
+        "app/medical/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/medical/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/medical/dashboard/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "app/medical/dashboard/page.tsx"
+        }
+      },
+      "layer": {
+        "app/medical/dashboard/page": "rsc"
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "app/medical/dashboard/page.tsx"
+    }
+  },
+  "edge": {}
+}

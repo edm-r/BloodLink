@@ -1,0 +1,20 @@
+{
+  "node": {
+    "009e11c9c9c9323543196376ac6c7f382c28d913fb": {
+      "workers": {
+        "app/donor/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/donor/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/donor/dashboard/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "app/donor/dashboard/page.tsx"
+        }
+      },
+      "layer": {
+        "app/donor/dashboard/page": "rsc"
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "app/donor/dashboard/page.tsx"
+    }
+  },
+  "edge": {}
+}
